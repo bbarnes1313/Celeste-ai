@@ -1,1 +1,15 @@
-{"name":"CELESTE Mark II","short_name":"CELESTE","start_url":"./index.html","display":"standalone","background_color":"#030710","theme_color":"#030710","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "CELESTE",
+  "short_name": "CELESTE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#030710",
+  "theme_color": "#030710",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
